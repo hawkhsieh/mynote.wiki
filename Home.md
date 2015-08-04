@@ -5,12 +5,10 @@ Drobox 就是簡單，有用
 Pinterest服務，$52/h  $17/h，省了71%的成本
 * airbnb
 Pretty much any time we can use and AWS service to solve a problem, we will so we do not have to solve that problem ourselves
-
 * redmart
 MVP: Magento 1.5.1 Running on a signel instance
 RedMart is not so much a retail company as it is a technology company focused on retail
-
-*GrapTaxi
+* GrapTaxi
 Now we can truly focus on growing our business
 
 
@@ -37,7 +35,6 @@ Setp2: $250  一段時間後，擴展了業務，平均花費$250
 # Track2 IoT
 * aws提供csdk來存取aws的資源，包含了直接存取DynamoDB SNS Kenisis
 * aws cli也可以建立DB
-* Leankit 
-** Demo
+* Leankit Demo
 
 
