@@ -4,14 +4,14 @@ AWS適合startup，全新的世界，重新開始建立
 Drobox 就是簡單，有用
 Pinterest服務，$52/h  $17/h，省了71%的成本
 * airbnb
-** Pretty much any time we can use and AWS service to solve a problem, we will so we do not have to solve that problem ourselves
+Pretty much any time we can use and AWS service to solve a problem, we will so we do not have to solve that problem ourselves
 
 * redmart
-** MVP: Magento 1.5.1 Running on a signel instance
-** RedMart is not so much a retail company as it is a technology company focused on retail
+MVP: Magento 1.5.1 Running on a signel instance
+RedMart is not so much a retail company as it is a technology company focused on retail
 
 *GrapTaxi
-** Now we can truly focus on growing our business
+Now we can truly focus on growing our business
 
 
 Idea -> MVP -> Scale
